@@ -1,5 +1,6 @@
-# parcial-programacion-Reservas-de-hotel-en-linea-
-Reservas de hotel en linea
+Repositorio biblioteca 
+
+Aplicativo para biblioteca
 
 [MaterialBibliografico.java](https://github.com/user-attachments/files/23382280/MaterialBibliografico.java)
 [Prestamo.java](https://github.com/user-attachments/files/23382281/Prestamo.java)
